@@ -1,0 +1,5 @@
+export { default as HomePage } from './HomePage'
+export { default as DashboardPage } from './DashboardPage'
+export { default as DayPage } from './DayPage'
+export { default as WelcomePage } from './WelcomePage'
+export { default as OnboardingPage } from './OnboardingPage'
